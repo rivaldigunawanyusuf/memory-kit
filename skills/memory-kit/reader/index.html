@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Memory Kit</title>
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/source-sans-3-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script nonce="%NONCE%">
+  // Set before the first paint, so the page does not flash.
+  const saved = JSON.parse(localStorage.getItem('look') || '{}');
+  if (saved.theme) document.documentElement.dataset.theme = saved.theme;
+  if (saved.size) document.documentElement.dataset.size = saved.size;
+  window.KEY = '%KEY%';
+</script>
+</head>
+<body>
+<a class="skip" href="#main"></a>
+<header class="bar">
+  <button class="quiet" id="menu" aria-expanded="false" aria-controls="side"></button>
+  <a href="#/">Memory Kit</a>
+  <button class="quiet" data-find></button>
+</header>
+<nav id="side"></nav>
+<main id="main" tabindex="-1"></main>
+<dialog id="find"></dialog>
+<dialog id="ask" aria-labelledby="ask-title"></dialog>
+<dialog id="zoom"></dialog>
+<div id="look" popover></div>
+<div id="note" role="status"></div>
+<script src="/lib/marked.umd.js"></script>
+<script src="/lib/purify.min.js"></script>
+<script src="/words.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
