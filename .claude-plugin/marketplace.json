@@ -1,0 +1,15 @@
+{
+  "name": "memory-kit",
+  "description": "Memory Kit and nothing else.",
+  "owner": {
+    "name": "Rivaldi Gunawan Yusuf",
+    "url": "https://github.com/rivaldigunawanyusuf"
+  },
+  "plugins": [
+    {
+      "name": "memory-kit",
+      "source": "./",
+      "description": "Project memory any coding agent can load cheaply: a small index, one file per topic read only when needed, a checker, and a local reader for people."
+    }
+  ]
+}

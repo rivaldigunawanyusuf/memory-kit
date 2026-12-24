@@ -1,0 +1,14 @@
+{
+  "name": "memory-kit",
+  "displayName": "Memory Kit",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg",
+  "description": "Project memory any coding agent can load cheaply: a small index, one file per topic read only when needed, a checker, and a local reader for people.",
+  "author": {
+    "name": "Rivaldi Gunawan Yusuf",
+    "url": "https://github.com/rivaldigunawanyusuf"
+  },
+  "homepage": "https://github.com/rivaldigunawanyusuf/memory-kit",
+  "repository": "https://github.com/rivaldigunawanyusuf/memory-kit",
+  "license": "MIT"
+}

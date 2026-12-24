@@ -1,0 +1,21 @@
+{
+  "name": "memory-kit",
+  "version": "1.0.0",
+  "description": "Project memory any coding agent can load cheaply: a small index, one file per topic read only when needed, a checker, and a local reader for people.",
+  "author": {
+    "name": "Rivaldi Gunawan Yusuf",
+    "url": "https://github.com/rivaldigunawanyusuf"
+  },
+  "homepage": "https://github.com/rivaldigunawanyusuf/memory-kit",
+  "repository": "https://github.com/rivaldigunawanyusuf/memory-kit",
+  "license": "MIT",
+  "keywords": [
+    "memory",
+    "context-engineering",
+    "agents-md",
+    "claude-code",
+    "codex",
+    "antigravity",
+    "documentation"
+  ]
+}

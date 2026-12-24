@@ -1,0 +1,16 @@
+{
+  "description": "Loads the project's memory index at the start of a session.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/skills/memory-kit/scripts/memory.py\" index --rule",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
